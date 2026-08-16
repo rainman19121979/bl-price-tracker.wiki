@@ -84,7 +84,7 @@ Manuell forcieren: Detail-Seite → "Aktualisieren"-Button → macht sofort eine
 
 **Ursache:** deine Formel hat keine Cost-Untergrenze, oder du hast fälschlich `myCost / myQty * X` verwendet (das war die alte Doku, ist ab v0.3.1 korrigiert — `myCost` ist bereits per-Stück).
 
-**Fix:** in deiner Formel `max(..., myCost * 1.30)` als Cost-Untergrenze einbauen. Siehe [Preisformel-Rezepte → Cost-Guardrail](./Preisformel-Rezepte.md#cost-guardrail).
+**Fix:** in deiner Formel `max(..., myCost * 1.30)` als Cost-Untergrenze einbauen. Siehe [Preisformel-Rezepte → Cost-Guardrail](Preisformel-Rezepte#cost-guardrail).
 
 ### Crawler crawlt nicht — steht bei "Nichts zu tun"
 

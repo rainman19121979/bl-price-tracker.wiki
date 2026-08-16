@@ -60,7 +60,7 @@ Passwort wird AES-256 verschlüsselt in der Datenbank abgelegt (gleicher Mechani
 
 ## Was wenn was schiefgeht
 
-Siehe [Troubleshooting → BSX-Import](./Troubleshooting.md#sonstiges). Häufigste Probleme:
+Siehe [Troubleshooting → BSX-Import](Troubleshooting#sonstiges). Häufigste Probleme:
 
 - **SMB-Auth-Fehler** — meist Domain-Feld unnötig gesetzt, oder SMB1 vs SMB2/3-Konflikt zwischen NAS und App
 - **"Ordner nicht gefunden"** — der Pfad ist aus Docker-Container-Sicht nicht sichtbar (bind-mount fehlt)

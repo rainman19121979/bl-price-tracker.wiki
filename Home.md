@@ -2,25 +2,25 @@
 
 Willkommen im Wiki. Hier findest du **tiefere Themen** die nicht in die README passen — Tutorials mit Bildern, Formel-Rezepte für verschiedene Store-Strategien, Troubleshooting bei Problemen, und einen Contribution-Guide für Entwickler.
 
-Der [README](../README.md) im Repo ist der Einstiegspunkt (was das Tool ist, Installation, Basis-Konfiguration). Das Wiki ergänzt das für Fortgeschrittenes.
+Der [README](https://github.com/rainman19121979/bl-price-tracker/blob/main/README.md) im Repo ist der Einstiegspunkt (was das Tool ist, Installation, Basis-Konfiguration). Das Wiki ergänzt das für Fortgeschrittenes.
 
 ## Inhalt
 
 ### Einstieg
-- [**Getting-Started-Tutorial**](./Getting-Started.md) — Schritt-für-Schritt vom Fresh-Install zum ersten Empfehlungspreis
-- [**Preisformel-Rezepte**](./Preisformel-Rezepte.md) — ~20 reale Preisformeln für verschiedene Store-Strategien (Aggressiv, Konservativ, Volumen-basiert, Cost-Guardrail, …)
+- [**Getting-Started-Tutorial**](Getting-Started) — Schritt-für-Schritt vom Fresh-Install zum ersten Empfehlungspreis
+- [**Preisformel-Rezepte**](Preisformel-Rezepte) — ~20 reale Preisformeln für verschiedene Store-Strategien (Aggressiv, Konservativ, Volumen-basiert, Cost-Guardrail, …)
 
 ### Setup + Betrieb
-- [**Bare-Metal-Install**](./Bare-Metal-Install.md) — Installation ohne Docker (Node.js + Postgres + Redis + systemd)
-- [**Deployment + Security**](./Deployment-Security.md) — VPS-Betrieb: HTTPS mit Caddy, Firewall, SSH-Härtung, Backup-Cronjob
-- [**BSX-Import**](./BSX-Import.md) — Verkäufe tracken über die 3 Import-Wege (manueller Upload, lokaler Ordner, SMB/NAS)
-- [**Advanced Crawler**](./Advanced-Crawler.md) — Wie der Crawler priorisiert, 80/20-Budget-Regel, was das Dashboard anzeigt
+- [**Bare-Metal-Install**](Bare-Metal-Install) — Installation ohne Docker (Node.js + Postgres + Redis + systemd)
+- [**Deployment + Security**](Deployment-Security) — VPS-Betrieb: HTTPS mit Caddy, Firewall, SSH-Härtung, Backup-Cronjob
+- [**BSX-Import**](BSX-Import) — Verkäufe tracken über die 3 Import-Wege (manueller Upload, lokaler Ordner, SMB/NAS)
+- [**Advanced Crawler**](Advanced-Crawler) — Wie der Crawler priorisiert, 80/20-Budget-Regel, was das Dashboard anzeigt
 
 ### Support
-- [**Troubleshooting / FAQ**](./Troubleshooting.md) — bekannte Probleme und ihre Lösungen
+- [**Troubleshooting / FAQ**](Troubleshooting) — bekannte Probleme und ihre Lösungen
 
 ### Für Entwickler
-- [**Contribution-Guide**](./Contribution-Guide.md) — Repo-Struktur, häufige Contribution-Typen, Design-Entscheidungen, Git-Workflow
+- [**Contribution-Guide**](Contribution-Guide) — Repo-Struktur, häufige Contribution-Typen, Design-Entscheidungen, Git-Workflow
 
 ## Wo Fragen stellen
 

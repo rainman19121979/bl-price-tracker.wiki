@@ -1,6 +1,6 @@
 # Bare-Metal-Installation (ohne Docker)
 
-Für Fortgeschrittene die kein Docker haben oder wollen. Der Docker-Weg ist deutlich einfacher — nutze [den Standard-Installer](../README.md#one-command-install-empfohlen) wenn du kannst.
+Für Fortgeschrittene die kein Docker haben oder wollen. Der Docker-Weg ist deutlich einfacher — nutze [den Standard-Installer](https://github.com/rainman19121979/bl-price-tracker/blob/main/README.md#one-command-install-empfohlen) wenn du kannst.
 
 **Voraussetzungen:**
 - Node.js 20+

@@ -2,7 +2,7 @@
 
 Sammlung realer Preisformeln für verschiedene Store-Strategien. Kopier eine als Startpunkt und pass sie an deine Situation an.
 
-**Vor dem Lesen** empfohlen: [`docs/PRICING_FORMULAS.md`](../docs/PRICING_FORMULAS.md) — dort stehen alle verfügbaren Variablen, Operatoren und Funktionen. Diese Seite hier zeigt Kombinationen für konkrete Szenarien.
+**Vor dem Lesen** empfohlen: [`docs/PRICING_FORMULAS.md`](https://github.com/rainman19121979/bl-price-tracker/blob/main/docs/PRICING_FORMULAS.md) — dort stehen alle verfügbaren Variablen, Operatoren und Funktionen. Diese Seite hier zeigt Kombinationen für konkrete Szenarien.
 
 ---
 
@@ -246,7 +246,7 @@ Reihenfolge der Regeln in `/settings/pricing-formulas` ist wichtig — die **ers
 
 ## KI-Assistenz beim Formel-Bauen
 
-Wenn du eine Formel für einen speziellen Fall brauchst, kannst du eine KI (Claude, ChatGPT, Gemini) fragen. Kopier den Inhalt von [`docs/PRICING_FORMULAS.md`](../docs/PRICING_FORMULAS.md) in einen Chat und stell deine Frage:
+Wenn du eine Formel für einen speziellen Fall brauchst, kannst du eine KI (Claude, ChatGPT, Gemini) fragen. Kopier den Inhalt von [`docs/PRICING_FORMULAS.md`](https://github.com/rainman19121979/bl-price-tracker/blob/main/docs/PRICING_FORMULAS.md) in einen Chat und stell deine Frage:
 
 > "Ich will eine Formel die: 30 % Marge auf Cost, aber nie mehr als 2× über dem Marktmedian, und bei mehr als 20 Anbietern am Markt zusätzlich 5 % Rabatt. Gib mir die Formel als einzige Zeile."
 

@@ -108,7 +108,7 @@ Zeigt aktuellen Modus + Rate:
 - Tageslimit erreicht → Dashboard "API Calls (24h)" ist am Limit
 - Alle Parts fresh → Wartungsmodus mit langen Delays, aber macht was
 
-Siehe [Troubleshooting → Preise/Crawler](./Troubleshooting.md#preise--crawler) für Details.
+Siehe [Troubleshooting → Preise/Crawler](Troubleshooting#preise--crawler) für Details.
 
 ### "Neue Lots werden nicht sofort gecrawlt"
 

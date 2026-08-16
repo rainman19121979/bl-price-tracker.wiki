@@ -46,7 +46,7 @@ Sonst funktionieren Login-Cookies nicht richtig. Nach Änderung: `docker compose
 
 ### 4. Selbst-Registrierung ist per Design geschlossen
 
-Nach dem allerersten Aufruf (bei dem du dein Admin-Konto anlegst) wird `/register` dauerhaft **404** — kein Fremder kann sich registrieren, egal ob deine URL im Netz kursiert. Die Instanz ist für **eine** Person / einen BL-Store gedacht (siehe [NOTICE.md](../NOTICE.md)).
+Nach dem allerersten Aufruf (bei dem du dein Admin-Konto anlegst) wird `/register` dauerhaft **404** — kein Fremder kann sich registrieren, egal ob deine URL im Netz kursiert. Die Instanz ist für **eine** Person / einen BL-Store gedacht (siehe [NOTICE.md](https://github.com/rainman19121979/bl-price-tracker/blob/main/NOTICE.md)).
 
 Zusätzliche User anlegen: aktuell nur direkt in der DB (`psql`) oder per Prisma-Studio, ein Admin-UI dafür ist bewusst nicht dabei.
 
@@ -107,7 +107,7 @@ Wenn du das alles umsetzt, ist der VPS-Betrieb genauso sicher wie andere selbstg
 
 Diese App ist **für den persönlichen Selbst-Host konzipiert** — eine Person / ein BrickLink-Store pro Instanz. Wenn du sie trotzdem für andere Nutzer öffnest (Community-Instanz, Familie mit mehreren BL-Stores, kleine Nutzergruppe), musst du selbst dafür sorgen dass die **BrickLink API Terms of Use** für Publikums-Anwendungen erfüllt sind:
 
-- **Attribution-Notice sichtbar in der UI** — der exakte Wortlaut steht in [NOTICE.md](../NOTICE.md): *"The term 'BrickLink' is a trademark of the LEGO Group BrickLink. This application uses the BrickLink API but is not endorsed or certified by LEGO BrickLink, Inc."*
+- **Attribution-Notice sichtbar in der UI** — der exakte Wortlaut steht in [NOTICE.md](https://github.com/rainman19121979/bl-price-tracker/blob/main/NOTICE.md): *"The term 'BrickLink' is a trademark of the LEGO Group BrickLink. This application uses the BrickLink API but is not endorsed or certified by LEGO BrickLink, Inc."*
 - **Kontakt-Email prominent anzeigen** für Third-Party-Anfragen
 - **Terms of Service + Privacy Policy** in visible location verlinken
 - **Jeder Nutzer** muss eigener aktiver **BrickLink-Seller** sein mit eigenen API-Zugangsdaten — Preisdaten dürfen nicht zwischen fremden BL-Accounts geteilt werden

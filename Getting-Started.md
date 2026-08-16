@@ -56,7 +56,7 @@ Trag ein:
 
 Klick "Registrieren" → wirst du auf `/login` weitergeleitet, meld dich mit den gerade angelegten Zugangsdaten an.
 
-**Wichtig:** dein erster Account wird **automatisch Admin**. Nach dem ersten User ist die `/register`-Seite dauerhaft dicht (BL API TOS — mehr dazu in [NOTICE.md](../NOTICE.md)).
+**Wichtig:** dein erster Account wird **automatisch Admin**. Nach dem ersten User ist die `/register`-Seite dauerhaft dicht (BL API TOS — mehr dazu in [NOTICE.md](https://github.com/rainman19121979/bl-price-tracker/blob/main/NOTICE.md)).
 
 ---
 
@@ -110,7 +110,7 @@ Bedeutung: "5 % unter dem 90-Tage-Verkaufsmedian, aber nie unter 30 % Marge auf 
 
 **Live-Vorschau** unten in der Regel-Karte zeigt dir sofort mit einem echten Lot aus deiner Watchlist was die Formel ergeben würde vs. dein aktueller Preis.
 
-Für erweiterte Formeln siehe [Preisformel-Rezepte](./Preisformel-Rezepte.md).
+Für erweiterte Formeln siehe [Preisformel-Rezepte](Preisformel-Rezepte).
 
 ---
 
@@ -146,7 +146,7 @@ Bei **1000 Calls/Tag und 10.000 Lots × 2 Calls = 20.000 Calls nötig** → **~3
 
 Damit du deine Empfehlungspreise mit einem Klick in deine BSX bekommst statt Copy-Werte-Umweg über BrickStore:
 
-Detailliert in [README → Preisempfehlungen übertragen → Weg A](../README.md#weg-a-empfohlen-brickstore-extension--ein-klick-kein-copy-paste). Kurzform:
+Detailliert in [README → Preisempfehlungen übertragen → Weg A](https://github.com/rainman19121979/bl-price-tracker/blob/main/README.md#weg-a-empfohlen-brickstore-extension--ein-klick-kein-copy-paste). Kurzform:
 
 1. `bricklink-price-tracker.bs.qml` aus `extensions/brickstore/` runterladen
 2. `trackerUrl` + `trackerToken` (unter Einstellungen → API-Tokens generieren) einsetzen
@@ -159,4 +159,4 @@ Detailliert in [README → Preisempfehlungen übertragen → Weg A](../README.md
 
 ## Wenn was schiefgeht
 
-Siehe [Troubleshooting](./Troubleshooting.md).
+Siehe [Troubleshooting](Troubleshooting).

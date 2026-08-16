@@ -2,7 +2,7 @@
 
 Diese Seite ist für Entwickler die contributen wollen. Sie erklärt die Code-Struktur, wichtige Design-Entscheidungen, und typische Contribution-Muster.
 
-**Vor jedem Beitrag:** einmal [`CLAUDE.md`](../CLAUDE.md) lesen — dort steht die vollständige Architektur-Übersicht. Diese Wiki-Seite ist die kurze Version fürs erste Aufnehmen.
+**Vor jedem Beitrag:** einmal [`CLAUDE.md`](https://github.com/rainman19121979/bl-price-tracker/blob/main/CLAUDE.md) lesen — dort steht die vollständige Architektur-Übersicht. Diese Wiki-Seite ist die kurze Version fürs erste Aufnehmen.
 
 ---
 
@@ -94,7 +94,7 @@ Analog wenn du eine neue Funktion (`log`, `sqrt` etc.) hinzufügen willst — in
 
 ### 4. Neue Preis-Aggregation / Query
 
-**Wichtig: das SQL-Performance-Muster** (siehe [`CLAUDE.md`](../CLAUDE.md) → "SQL performance"):
+**Wichtig: das SQL-Performance-Muster** (siehe [`CLAUDE.md`](https://github.com/rainman19121979/bl-price-tracker/blob/main/CLAUDE.md) → "SQL performance"):
 
 - **`WITH latest AS (SELECT DISTINCT ON ...)` + JOIN** — für "neuester Snapshot pro Part". Immer so.
 - **NIEMALS korrelierte Subquery** `fetched_at = (SELECT MAX(...) FROM price_stock ps2 WHERE ...)` — das dauert 4-43 Sek bei vielen Parts.
@@ -125,7 +125,7 @@ Wenn du Tests hinzufügen willst — gerne, aber als separate PR, nicht in featu
 
 ## Wichtige Design-Entscheidungen (Lesbarkeit)
 
-Aus [`CLAUDE.md`](../CLAUDE.md) die wichtigsten für Contributors:
+Aus [`CLAUDE.md`](https://github.com/rainman19121979/bl-price-tracker/blob/main/CLAUDE.md) die wichtigsten für Contributors:
 
 - **Kein Queue-System** — Crawler picked dynamisch aus `user_watchlists` basierend auf Staleness. Die `crawl_queue`-Tabelle existiert im Schema, wird aber nicht mehr aktiv genutzt.
 - **Fetch-once, filter-many** — BL-API-Calls sind teuer, wir crawlen weltweit (ohne country_code) und filtern per SQL. Ausnahme: Stock, weil BL dort keine Country-Codes pro Entry liefert — da crawlen wir pro `sellerCountries[i]` separat mit `country_code=X`.
